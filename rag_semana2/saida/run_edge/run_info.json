@@ -1,0 +1,12 @@
+{
+  "strategy": "repartition",
+  "n_partitions_requested": 2,
+  "n_files": 3,
+  "n_files_on_disk": 4,
+  "total_bytes": 15130,
+  "extract_s": 3.65,
+  "total_s": 8.852,
+  "master": "local[2]",
+  "default_parallelism": 2,
+  "output": "saida/run_edge"
+}

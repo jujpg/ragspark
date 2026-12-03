@@ -1,0 +1,13 @@
+{
+  "strategy": "pages_balanced",
+  "n_partitions_requested": 8,
+  "n_files": 30,
+  "n_files_on_disk": 30,
+  "total_bytes": 1474443,
+  "plan_s": 2.861,
+  "extract_s": 32.503,
+  "total_s": 39.733,
+  "master": "local[4]",
+  "default_parallelism": 4,
+  "output": "saida/simulacao/stress_l4_pages_balanced_8"
+}

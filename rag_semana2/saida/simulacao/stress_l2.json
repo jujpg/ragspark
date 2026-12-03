@@ -1,0 +1,116 @@
+{
+  "master": "local[2]",
+  "measured": [
+    {
+      "label": "stress_l2",
+      "strategy": "pages_balanced",
+      "n_requested": 8,
+      "plan_s": 2.97,
+      "n_nonempty": 8,
+      "extract_s": 31.519,
+      "total_s": 39.302,
+      "max_partition_s": 7.74,
+      "mean_partition_s": 6.93,
+      "skew": 1.12,
+      "distinct_python_workers": 2,
+      "partitions": [
+        {
+          "part": 0,
+          "docs": 4,
+          "pages": 51,
+          "bytes": 70797,
+          "cost_s": 7.511,
+          "workers": 1
+        },
+        {
+          "part": 1,
+          "docs": 3,
+          "pages": 44,
+          "bytes": 59920,
+          "cost_s": 5.982,
+          "workers": 1
+        },
+        {
+          "part": 2,
+          "docs": 3,
+          "pages": 44,
+          "bytes": 59812,
+          "cost_s": 6.73,
+          "workers": 1
+        },
+        {
+          "part": 3,
+          "docs": 4,
+          "pages": 52,
+          "bytes": 73422,
+          "cost_s": 7.332,
+          "workers": 1
+        },
+        {
+          "part": 4,
+          "docs": 4,
+          "pages": 52,
+          "bytes": 73422,
+          "cost_s": 7.74,
+          "workers": 1
+        },
+        {
+          "part": 5,
+          "docs": 4,
+          "pages": 48,
+          "bytes": 68206,
+          "cost_s": 7.164,
+          "workers": 1
+        },
+        {
+          "part": 6,
+          "docs": 4,
+          "pages": 48,
+          "bytes": 687059,
+          "cost_s": 6.102,
+          "workers": 1
+        },
+        {
+          "part": 7,
+          "docs": 4,
+          "pages": 51,
+          "bytes": 381805,
+          "cost_s": 6.886,
+          "workers": 1
+        }
+      ]
+    }
+  ],
+  "simulated": {
+    "pages_balanced_8": {
+      "total_work_s": 55.45,
+      "largest_task_s": 7.74,
+      "rows": [
+        {
+          "executors": 2,
+          "makespan_s": 28.89,
+          "speedup": 1.92,
+          "efficiency_pct": 96.0
+        },
+        {
+          "executors": 4,
+          "makespan_s": 14.4,
+          "speedup": 3.85,
+          "efficiency_pct": 96.3
+        },
+        {
+          "executors": 8,
+          "makespan_s": 7.74,
+          "speedup": 7.16,
+          "efficiency_pct": 89.6
+        },
+        {
+          "executors": 16,
+          "makespan_s": 7.74,
+          "speedup": 7.16,
+          "efficiency_pct": 44.8
+        }
+      ]
+    }
+  }
+}

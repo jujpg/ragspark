@@ -1,0 +1,46 @@
+{
+  "documents": {
+    "total": 4,
+    "with_text": 1,
+    "failed": 2,
+    "with_ocr_pages": 0,
+    "repaired": 1,
+    "with_tables": 1,
+    "duplicates": 0,
+    "failed_files": [
+      {
+        "file_name": "nao_e_pdf.pdf",
+        "error": "não foi possível abrir: FileDataError"
+      },
+      {
+        "file_name": "vazio.pdf",
+        "error": "arquivo vazio (0 bytes), ignorado pelo Spark"
+      }
+    ],
+    "repaired_files": [
+      "corrompido_truncado.pdf"
+    ]
+  },
+  "pages": {
+    "total": 14,
+    "ok": 8,
+    "blank": 6,
+    "needs_ocr": 0,
+    "tables_detected": 2,
+    "header_footer_blocks_removed": 14,
+    "chars": 8446,
+    "words": 1302
+  },
+  "week1_criteria": {
+    "pdfs_with_text_pct": {
+      "value": 25.0,
+      "target": ">= 95",
+      "met": false
+    },
+    "pages_blank_or_unreadable_pct": {
+      "value": 42.9,
+      "target": "<= 5",
+      "met": false
+    }
+  }
+}

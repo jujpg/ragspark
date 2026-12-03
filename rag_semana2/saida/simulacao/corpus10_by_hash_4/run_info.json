@@ -1,0 +1,13 @@
+{
+  "strategy": "by_hash",
+  "n_partitions_requested": 4,
+  "n_files": 10,
+  "n_files_on_disk": 10,
+  "total_bytes": 491391,
+  "plan_s": 0.011,
+  "extract_s": 10.445,
+  "total_s": 11.31,
+  "master": "local[2]",
+  "default_parallelism": 2,
+  "output": "saida/simulacao/corpus10_by_hash_4"
+}

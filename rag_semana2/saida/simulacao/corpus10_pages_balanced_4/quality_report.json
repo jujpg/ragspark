@@ -1,0 +1,35 @@
+{
+  "documents": {
+    "total": 10,
+    "with_text": 10,
+    "failed": 0,
+    "with_ocr_pages": 1,
+    "repaired": 0,
+    "with_tables": 10,
+    "duplicates": 0,
+    "failed_files": [],
+    "repaired_files": []
+  },
+  "pages": {
+    "total": 130,
+    "ok": 127,
+    "blank": 1,
+    "needs_ocr": 2,
+    "tables_detected": 26,
+    "header_footer_blocks_removed": 254,
+    "chars": 137404,
+    "words": 21495
+  },
+  "week1_criteria": {
+    "pdfs_with_text_pct": {
+      "value": 100.0,
+      "target": ">= 95",
+      "met": true
+    },
+    "pages_blank_or_unreadable_pct": {
+      "value": 2.3,
+      "target": "<= 5",
+      "met": true
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "strategy": "size_balanced",
+  "n_partitions_requested": 4,
+  "n_files": 10,
+  "n_files_on_disk": 10,
+  "total_bytes": 491391,
+  "plan_s": 0.264,
+  "extract_s": 11.973,
+  "total_s": 13.102,
+  "master": "local[2]",
+  "default_parallelism": 2,
+  "output": "saida/simulacao/corpus10_size_balanced_4"
+}

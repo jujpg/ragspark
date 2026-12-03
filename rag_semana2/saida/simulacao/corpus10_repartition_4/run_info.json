@@ -1,0 +1,13 @@
+{
+  "strategy": "repartition",
+  "n_partitions_requested": 4,
+  "n_files": 10,
+  "n_files_on_disk": 10,
+  "total_bytes": 491391,
+  "plan_s": 0.004,
+  "extract_s": 10.669,
+  "total_s": 11.859,
+  "master": "local[2]",
+  "default_parallelism": 2,
+  "output": "saida/simulacao/corpus10_repartition_4"
+}

@@ -1,0 +1,13 @@
+{
+  "strategy": "pages_balanced",
+  "n_partitions_requested": 4,
+  "n_files": 10,
+  "n_files_on_disk": 10,
+  "total_bytes": 491391,
+  "plan_s": 2.47,
+  "extract_s": 11.688,
+  "total_s": 18.366,
+  "master": "local[2]",
+  "default_parallelism": 2,
+  "output": "saida/run_10pdfs"
+}

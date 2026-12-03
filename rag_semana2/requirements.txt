@@ -1,0 +1,7 @@
+pyspark>=4.0
+pymupdf>=1.24
+pandas>=2.2,<3
+pyarrow>=15
+# apenas para gerar os PDFs sintéticos (gerar_pdfs_exemplo.py):
+reportlab>=4.0
+pillow>=10.1
